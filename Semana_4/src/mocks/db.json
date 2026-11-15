@@ -1,0 +1,217 @@
+{
+    "categorias": [
+        {
+            "id": 1,
+            "nombre": "Cuentos",
+            "descripcion": "Historias cortas para leer en voz alta y antes de dormir."
+        },
+        {
+            "id": 2,
+            "nombre": "Animales",
+            "descripcion": "Libros con osos, ratones, orugas y otros amigos del bosque."
+        },
+        {
+            "id": 3,
+            "nombre": "Aventuras",
+            "descripcion": "Viajes, islas, piratas y niños que se animan a ir más lejos."
+        },
+        {
+            "id": 4,
+            "nombre": "Fantasía",
+            "descripcion": "Mundos mágicos donde todo puede pasar."
+        }
+    ],
+    "libros": [
+        {
+            "id": 1,
+            "titulo": "Elmer",
+            "autor": "David McKee",
+            "categoriaId": 1,
+            "anio": 1968,
+            "edad": "3 a 6 años",
+            "precio": 9990,
+            "portada": "/libros/elmer.webp",
+            "descripcion": "Un elefante de colores, distinto al resto de la manada, descubre que ser diferente también es motivo de alegría."
+        },
+        {
+            "id": 2,
+            "titulo": "El monstruo de colores",
+            "autor": "Anna Llenas",
+            "categoriaId": 1,
+            "anio": 2012,
+            "edad": "3 a 6 años",
+            "precio": 12990,
+            "destacado": true,
+            "portada": "/libros/el-monstruo-de-colores.webp",
+            "descripcion": "Un monstruo aprende a reconocer lo que siente y a ordenar sus emociones por colores."
+        },
+        {
+            "id": 3,
+            "titulo": "Buenas noches, Luna",
+            "autor": "Margaret Wise Brown",
+            "categoriaId": 1,
+            "anio": 1947,
+            "edad": "1 a 4 años",
+            "precio": 8990,
+            "portada": "/libros/buenas-noches-luna.webp",
+            "descripcion": "Un conejito se despide de cada objeto de su habitación antes de dormir."
+        },
+        {
+            "id": 4,
+            "titulo": "El patito feo",
+            "autor": "Hans Christian Andersen",
+            "categoriaId": 1,
+            "anio": 1843,
+            "edad": "4 a 8 años",
+            "precio": 7990,
+            "portada": "/libros/el-patito-feo.webp",
+            "descripcion": "Un patito rechazado por su aspecto descubre con el tiempo quién es en realidad."
+        },
+        {
+            "id": 5,
+            "titulo": "La oruga muy hambrienta",
+            "autor": "Eric Carle",
+            "categoriaId": 2,
+            "anio": 1969,
+            "edad": "1 a 4 años",
+            "precio": 10990,
+            "destacado": true,
+            "portada": "/libros/la-oruga-muy-hambrienta.webp",
+            "descripcion": "Una oruga come un poco más cada día hasta transformarse en una mariposa."
+        },
+        {
+            "id": 6,
+            "titulo": "Oso pardo, oso pardo, ¿qué ves ahí?",
+            "autor": "Bill Martin Jr.",
+            "categoriaId": 2,
+            "anio": 1967,
+            "edad": "1 a 4 años",
+            "precio": 9990,
+            "portada": "/libros/oso-pardo-oso-pardo.webp",
+            "descripcion": "Un recorrido rimado por animales de colores que se preguntan unos a otros qué están viendo."
+        },
+        {
+            "id": 7,
+            "titulo": "Winnie the Pooh",
+            "autor": "A. A. Milne",
+            "categoriaId": 2,
+            "anio": 1926,
+            "edad": "4 a 8 años",
+            "precio": 10990,
+            "portada": "/libros/winnie-the-pooh.webp",
+            "descripcion": "Un osito de peluche y sus amigos del Bosque de los Cien Acres viven pequeñas aventuras todos los días."
+        },
+        {
+            "id": 8,
+            "titulo": "El Grúfalo",
+            "autor": "Julia Donaldson",
+            "categoriaId": 2,
+            "anio": 1999,
+            "edad": "3 a 7 años",
+            "precio": 11990,
+            "portada": "/libros/el-grufalo.webp",
+            "descripcion": "Un ratón inventa a una criatura terrible para escapar de los animales del bosque."
+        },
+        {
+            "id": 9,
+            "titulo": "Donde viven los monstruos",
+            "autor": "Maurice Sendak",
+            "categoriaId": 3,
+            "anio": 1963,
+            "edad": "4 a 8 años",
+            "precio": 11990,
+            "destacado": true,
+            "portada": "/libros/donde-viven-los-monstruos.webp",
+            "descripcion": "Max, castigado en su cuarto, viaja a una isla de monstruos y se convierte en su rey."
+        },
+        {
+            "id": 10,
+            "titulo": "Peter Pan",
+            "autor": "J. M. Barrie",
+            "categoriaId": 3,
+            "anio": 1911,
+            "edad": "7 a 12 años",
+            "precio": 10990,
+            "portada": "/libros/peter-pan.webp",
+            "descripcion": "Un niño que no quiere crecer lleva a los hermanos Darling al País de Nunca Jamás."
+        },
+        {
+            "id": 11,
+            "titulo": "La isla del tesoro",
+            "autor": "Robert Louis Stevenson",
+            "categoriaId": 3,
+            "anio": 1883,
+            "edad": "10 a 14 años",
+            "precio": 12990,
+            "portada": "/libros/la-isla-del-tesoro.webp",
+            "descripcion": "Un joven se embarca en busca de un tesoro y tiene que enfrentarse a una banda de piratas."
+        },
+        {
+            "id": 12,
+            "titulo": "Pippi Calzaslargas",
+            "autor": "Astrid Lindgren",
+            "categoriaId": 3,
+            "anio": 1945,
+            "edad": "6 a 10 años",
+            "precio": 10990,
+            "portada": "/libros/pippi-calzaslargas.webp",
+            "descripcion": "Una niña de trenzas pelirrojas y fuerza extraordinaria vive sola con un caballo y un mono."
+        },
+        {
+            "id": 13,
+            "titulo": "Alicia en el país de las maravillas",
+            "autor": "Lewis Carroll",
+            "categoriaId": 4,
+            "anio": 1865,
+            "edad": "8 a 12 años",
+            "precio": 11990,
+            "portada": "/libros/alicia-en-el-pais-de-las-maravillas.webp",
+            "descripcion": "Una niña cae por una madriguera y llega a un mundo donde nada tiene sentido."
+        },
+        {
+            "id": 14,
+            "titulo": "El mago de Oz",
+            "autor": "L. Frank Baum",
+            "categoriaId": 4,
+            "anio": 1900,
+            "edad": "7 a 12 años",
+            "precio": 10990,
+            "portada": "/libros/el-mago-de-oz.webp",
+            "descripcion": "Dorothy llega a una tierra mágica y sigue el camino amarillo para encontrar la forma de volver a casa."
+        },
+        {
+            "id": 15,
+            "titulo": "Charlie y la fábrica de chocolate",
+            "autor": "Roald Dahl",
+            "categoriaId": 4,
+            "anio": 1964,
+            "edad": "8 a 12 años",
+            "precio": 12990,
+            "portada": "/libros/charlie-y-la-fabrica-de-chocolate.webp",
+            "descripcion": "Un niño gana la oportunidad de visitar la misteriosa fábrica de chocolate de Willy Wonka."
+        },
+        {
+            "id": 16,
+            "titulo": "Harry Potter y la piedra filosofal",
+            "autor": "J. K. Rowling",
+            "categoriaId": 4,
+            "anio": 1997,
+            "edad": "9 a 13 años",
+            "precio": 14990,
+            "destacado": true,
+            "portada": "/libros/harry-potter-y-la-piedra-filosofal.webp",
+            "descripcion": "Un niño descubre en su cumpleaños número once que es mago y entra a estudiar a Hogwarts."
+        },
+        {
+            "id": 17,
+            "titulo": "Matilda",
+            "autor": "Roald Dahl",
+            "categoriaId": 4,
+            "anio": 1988,
+            "edad": "7 a 11 años",
+            "precio": 11990,
+            "portada": "/libros/matilda.webp",
+            "descripcion": "Una niña muy inteligente descubre que tiene un poder especial y se enfrenta a la cruel directora de su colegio."
+        }
+    ]
+}
