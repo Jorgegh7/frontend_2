@@ -6,14 +6,15 @@ import MensajeError from '../components/molecules/MensajeError'
 import EstadoVacio from '../components/molecules/EstadoVacio'
 import useFetch from '../hooks/useFetch'
 import { MENSAJES_ERROR } from '../data/mensajesError.js'
+import { API_REST } from '../data/api.js'
 
 function Destinos() {
     const [parametros, setParametros] = useSearchParams()
     const busqueda = parametros.get('q') ?? ''
 
     const url = busqueda
-        ? `/api/destinos?q=${encodeURIComponent(busqueda)}`
-        : '/api/destinos'
+        ? `${API_REST}/destinos?q=${encodeURIComponent(busqueda)}`
+        : `${API_REST}/destinos`
 
     const { datos: destinos, cargando, error, noEncontrado, reintentar } = useFetch(url)
 

@@ -7,9 +7,10 @@ import useFetch from '../hooks/useFetch'
 import { PASOS } from '../data/presentacion.js'
 import { MENSAJES_ERROR } from '../data/mensajesError.js'
 import logo from '../assets/logoFondoAzul.jpg'
+import { API_REST } from '../data/api.js'
 
 function Inicio() {
-    const { datos, cargando, error, noEncontrado, reintentar } = useFetch('/api/destinos')
+    const { datos, cargando, error, noEncontrado, reintentar } = useFetch(`${API_REST}/destinos`)
 
     // Un 404 en una lista también se muestra como error, con el mensaje de la tabla.
     const falla = error ?? (noEncontrado ? `Error 404: ${MENSAJES_ERROR.codigos[404]}` : null)

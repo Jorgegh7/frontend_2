@@ -3,6 +3,7 @@ import db from './db.json'
 import { MENSAJES_ERROR } from '../data/mensajesError.js'
 import { contieneTexto } from '../util/normalizarTexto.js'
 import { GRAPHQL_ENDPOINT } from '../graphql/endpoint.js'
+import { API_REST } from '../data/api.js'
 
 // Guarda los códigos de prueba que ya fallaron una vez (escenario "una-vez").
 const intentosFallidos = new Set()
@@ -12,7 +13,7 @@ const api = graphql.link(GRAPHQL_ENDPOINT)
 
 export const handlers = [
     // ---------- REST ----------
-    http.get('/api/destinos', async ({ request }) => {
+    http.get(`${API_REST}/destinos`, async ({ request }) => {
         await delay(1000)
 
         const url = new URL(request.url)
@@ -58,7 +59,7 @@ export const handlers = [
         return HttpResponse.json(db.destinos)
     }),
 
-    http.get('/api/destinos/:id', async ({ params }) => {
+    http.get(`${API_REST}/destinos/:id`, async ({ params }) => {
         await delay(1000)
 
         const destino = db.destinos.find((item) => String(item.id) === params.id)

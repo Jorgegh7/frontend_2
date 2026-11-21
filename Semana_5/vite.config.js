@@ -7,5 +7,5 @@ export default defineConfig(({ mode }) => ({
   // Publicado en gh-pages, el sitio vive bajo /frontend_2/.
   // La compilación y la vista previa usan la subcarpeta (modo production);
   // el desarrollo se queda en la raíz, para no cambiar cómo trabajas.
-  base: mode === 'production' ? '/frontend_2/' : '/',
+  base: mode === 'production' ? '/frontend_2/Semana_5/' : '/',
 }))

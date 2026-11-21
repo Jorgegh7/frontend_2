@@ -10,14 +10,14 @@ import { OBTENER_VUELOS, OBTENER_HOTELES } from '../graphql/operaciones'
 import NoEncontrada from './NoEncontrada'
 import { mensajeDeErrorGraphQL } from '../graphql/mensajeDeError'
 import { rutaImagen } from '../util/rutaImagen.js'
+import { API_REST } from '../data/api.js'
 
 function DetalleDestino() {
     const { id } = useParams()
 
     // REST: los datos del destino
-    const { datos: destino, cargando, error, noEncontrado, reintentar } = useFetch(
-        `/api/destinos/${id}`,
-    )
+    const { datos: destino, cargando, error, noEncontrado, reintentar } = useFetch(`${API_REST}/destinos/${id}`)
+
 
     // GraphQL: dos consultas independientes, cada una con su propio estado
     const consultaVuelos = useQuery(OBTENER_VUELOS, { variables: { destinoId: id } })

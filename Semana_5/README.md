@@ -176,12 +176,12 @@ La ruta `/pruebas`, que no aparece en el menú, permite provocar cada situación
 
 ## Publicación
 
-El sitio está publicado en GitHub Pages: https://jorgegh7.github.io/frontend_2/
+El sitio está publicado en GitHub Pages: https://jorgegh7.github.io/frontend_2/Semana_5/
 
-- `vite.config.js` define `base: '/frontend_2/'` para la compilación y la vista previa, y deja el desarrollo en la raíz.
-- El service worker de MSW y el `basename` del router toman la ruta de `import.meta.env.BASE_URL`.
-- Las fotos de los destinos pasan por `src/util/rutaImagen.js`, que antepone esa ruta, para que se encuentren bajo la subcarpeta.
-- Como GitHub Pages no reconoce las rutas internas de la aplicación, se publica una copia de `index.html` como `404.html`, y así recargar `/destinos/2` también funciona.
+- `vite.config.js` define `base: '/frontend_2/Semana_5/'` para la compilación y la vista previa, y deja el desarrollo en la raíz.
+- La API simulada (MSW) se enciende también en la versión publicada, porque GitHub Pages no tiene servidor. El service worker, el `basename` del router y las direcciones de la API (`src/data/api.js` y `src/graphql/endpoint.js`) toman la ruta de `import.meta.env.BASE_URL`.
+- Las fotos de los destinos pasan por `src/util/rutaImagen.js`, que antepone esa ruta.
+- GitHub Pages no conoce las rutas internas de la aplicación, así que se publica una copia de `index.html` como `404.html` en la raíz del sitio, y recargar cualquier página funciona.
 
 ## Autor
 
