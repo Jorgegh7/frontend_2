@@ -1,0 +1,300 @@
+{
+    "destinos": [
+        {
+            "id": 1,
+            "nombre": "Buenos Aires",
+            "pais": "Argentina",
+            "descripcion": "Capital cultural de Sudamérica, con tango, librerías, parrillas y barrios llenos de historia.",
+            "actividades": [
+                "Espectáculo de tango",
+                "Barrio de La Boca",
+                "Cementerio de la Recoleta",
+                "Feria de San Telmo"
+            ],
+            "imagen": "/destinos/buenos-aires.jpg"
+        },
+        {
+            "id": 2,
+            "nombre": "Río de Janeiro",
+            "pais": "Brasil",
+            "descripcion": "Ciudad entre el mar y la montaña, con playas famosas, samba y vistas inolvidables.",
+            "actividades": [
+                "Cristo Redentor",
+                "Pan de Azúcar",
+                "Playa de Copacabana",
+                "Playa de Ipanema"
+            ],
+            "imagen": "/destinos/rio-de-janeiro.jpg"
+        },
+        {
+            "id": 3,
+            "nombre": "Cusco",
+            "pais": "Perú",
+            "descripcion": "Antigua capital del imperio inca y puerta de entrada a Machu Picchu y al Valle Sagrado.",
+            "actividades": [
+                "Machu Picchu",
+                "Valle Sagrado",
+                "Sacsayhuamán",
+                "Plaza de Armas"
+            ],
+            "imagen": "/destinos/cusco.jpg"
+        },
+        {
+            "id": 4,
+            "nombre": "Torres del Paine",
+            "pais": "Chile",
+            "descripcion": "Parque nacional de la Patagonia, con montañas de granito, lagos de color turquesa y glaciares.",
+            "actividades": [
+                "Mirador Base Torres",
+                "Circuito W",
+                "Navegación por el Lago Grey",
+                "Avistamiento de fauna"
+            ],
+            "imagen": "/destinos/torres-del-paine.jpg"
+        }
+    ],
+    "vuelos": [
+        {
+            "id": 1,
+            "destinoId": 1,
+            "aerolinea": "Aerolíneas Argentinas",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-01-14",
+            "fechaRegreso": "2027-01-19",
+            "precio": 219990,
+            "asientosDisponibles": 20
+        },
+        {
+            "id": 2,
+            "destinoId": 1,
+            "aerolinea": "LATAM",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-02-04",
+            "fechaRegreso": "2027-02-09",
+            "precio": 199990,
+            "asientosDisponibles": 8
+        },
+        {
+            "id": 3,
+            "destinoId": 1,
+            "aerolinea": "JetSMART",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-03-12",
+            "fechaRegreso": "2027-03-16",
+            "precio": 169990,
+            "asientosDisponibles": 0
+        },
+        {
+            "id": 4,
+            "destinoId": 2,
+            "aerolinea": "LATAM",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-01-18",
+            "fechaRegreso": "2027-01-25",
+            "precio": 429990,
+            "asientosDisponibles": 10
+        },
+        {
+            "id": 5,
+            "destinoId": 2,
+            "aerolinea": "SKY Airline",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-02-15",
+            "fechaRegreso": "2027-02-22",
+            "precio": 369990,
+            "asientosDisponibles": 4
+        },
+        {
+            "id": 6,
+            "destinoId": 2,
+            "aerolinea": "GOL",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-03-08",
+            "fechaRegreso": "2027-03-15",
+            "precio": 389990,
+            "asientosDisponibles": 13
+        },
+        {
+            "id": 7,
+            "destinoId": 3,
+            "aerolinea": "LATAM",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-01-08",
+            "fechaRegreso": "2027-01-14",
+            "precio": 319990,
+            "asientosDisponibles": 11
+        },
+        {
+            "id": 8,
+            "destinoId": 3,
+            "aerolinea": "SKY Airline",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-02-12",
+            "fechaRegreso": "2027-02-18",
+            "precio": 279990,
+            "asientosDisponibles": 6
+        },
+        {
+            "id": 9,
+            "destinoId": 3,
+            "aerolinea": "LATAM",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-03-05",
+            "fechaRegreso": "2027-03-11",
+            "precio": 299990,
+            "asientosDisponibles": 15
+        },
+        {
+            "id": 10,
+            "destinoId": 4,
+            "aerolinea": "LATAM",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-01-12",
+            "fechaRegreso": "2027-01-19",
+            "precio": 169990,
+            "asientosDisponibles": 18
+        },
+        {
+            "id": 11,
+            "destinoId": 4,
+            "aerolinea": "SKY Airline",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-02-02",
+            "fechaRegreso": "2027-02-09",
+            "precio": 139990,
+            "asientosDisponibles": 7
+        },
+        {
+            "id": 12,
+            "destinoId": 4,
+            "aerolinea": "JetSMART",
+            "origen": "Santiago (SCL)",
+            "fechaSalida": "2027-02-20",
+            "fechaRegreso": "2027-02-27",
+            "precio": 129990,
+            "asientosDisponibles": 21
+        }
+    ],
+    "hoteles": [
+        {
+            "id": 1,
+            "destinoId": 1,
+            "nombre": "Hotel Palermo Verde",
+            "estrellas": 3,
+            "precioNoche": 58000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 15
+        },
+        {
+            "id": 2,
+            "destinoId": 1,
+            "nombre": "Hotel Tango Centro",
+            "estrellas": 4,
+            "precioNoche": 92000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 9
+        },
+        {
+            "id": 3,
+            "destinoId": 1,
+            "nombre": "Residencia Recoleta Alta",
+            "estrellas": 5,
+            "precioNoche": 155000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-02-28",
+            "habitacionesDisponibles": 2
+        },
+        {
+            "id": 4,
+            "destinoId": 2,
+            "nombre": "Pousada Ipanema Sol",
+            "estrellas": 3,
+            "precioNoche": 52000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 11
+        },
+        {
+            "id": 5,
+            "destinoId": 2,
+            "nombre": "Hotel Copacabana Mar",
+            "estrellas": 4,
+            "precioNoche": 98000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 0
+        },
+        {
+            "id": 6,
+            "destinoId": 2,
+            "nombre": "Hotel Pan de Azúcar Vista",
+            "estrellas": 5,
+            "precioNoche": 185000,
+            "disponibleDesde": "2027-01-05",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 6
+        },
+        {
+            "id": 7,
+            "destinoId": 3,
+            "nombre": "Hostal Plaza Inca",
+            "estrellas": 3,
+            "precioNoche": 38000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 12
+        },
+        {
+            "id": 8,
+            "destinoId": 3,
+            "nombre": "Hotel Piedra Antigua",
+            "estrellas": 4,
+            "precioNoche": 79000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 8
+        },
+        {
+            "id": 9,
+            "destinoId": 3,
+            "nombre": "Casa Hacienda Andina",
+            "estrellas": 5,
+            "precioNoche": 145000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 5
+        },
+        {
+            "id": 10,
+            "destinoId": 4,
+            "nombre": "Refugio Paine Sur",
+            "estrellas": 3,
+            "precioNoche": 62000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 10
+        },
+        {
+            "id": 11,
+            "destinoId": 4,
+            "nombre": "Hotel Lago Turquesa",
+            "estrellas": 4,
+            "precioNoche": 115000,
+            "disponibleDesde": "2027-01-01",
+            "disponibleHasta": "2027-03-31",
+            "habitacionesDisponibles": 6
+        },
+        {
+            "id": 12,
+            "destinoId": 4,
+            "nombre": "Lodge Glaciar Austral",
+            "estrellas": 5,
+            "precioNoche": 195000,
+            "disponibleDesde": "2027-01-15",
+            "disponibleHasta": "2027-03-15",
+            "habitacionesDisponibles": 4
+        }
+    ]
+}
